@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\container">
+      <UniqueIdentifier>{e64d3312-7342-443a-bd19-ff995da32e9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\container">
+      <UniqueIdentifier>{d3d18f09-3d22-4639-b6b2-9a1273e98f9b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\heap">
+      <UniqueIdentifier>{531a1728-a630-4bb0-a1a8-2cec861df7e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\heap">
+      <UniqueIdentifier>{f44377a0-b42c-4616-96e3-3078978def72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\heap\vec">
+      <UniqueIdentifier>{0bd01cb6-3212-4dc4-994e-f0129bafd398}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\list">
+      <UniqueIdentifier>{618f4c5b-e051-4812-9278-7204fc69b983}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\list">
+      <UniqueIdentifier>{a65d1f25-5393-4b20-ba48-3e8ee63b926d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\pq">
+      <UniqueIdentifier>{90053d81-eda6-40fd-a3d0-6a7261ddfaa6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\pq\heap">
+      <UniqueIdentifier>{7b2b1ba2-4c59-458a-bdc4-22f1d1235fa3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\set">
+      <UniqueIdentifier>{ee5a378a-13b9-468c-8395-97da5ec9d718}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\set\list">
+      <UniqueIdentifier>{e9ef5b1d-b8b6-4b73-94a4-166a75aa593c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\set\vector">
+      <UniqueIdentifier>{cb6300ef-1347-4c45-8efd-7db0e74a231c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\set">
+      <UniqueIdentifier>{d17da5cc-cdef-4d82-8d47-3df61fa87b42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\set\list">
+      <UniqueIdentifier>{c74df710-7f49-482f-a647-944a849160cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\set\vector">
+      <UniqueIdentifier>{298178ce-75ef-4300-ab0d-c6c9a9b0b50d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\vector">
+      <UniqueIdentifier>{95c6bf7c-92ec-498d-90f8-7ae99d64db3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\vector">
+      <UniqueIdentifier>{3e3e334a-14dd-4607-8f6c-83f83226a633}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\pq">
+      <UniqueIdentifier>{3cd0008e-3a5f-4ee0-ac92-6f34f45b301c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\pq\heap">
+      <UniqueIdentifier>{763617d8-7e08-46d8-a51e-a6927228796e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\zmytest">
+      <UniqueIdentifier>{24ef9cef-f7a3-4fb2-aa2b-6d2428696ec2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zmytest">
+      <UniqueIdentifier>{e42a0707-b181-4f4f-a5f2-920ec941c3f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\zlasdtest">
+      <UniqueIdentifier>{d10de07d-0879-4f5f-b0e1-a8636588b2c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zlasdtest">
+      <UniqueIdentifier>{10b8cac3-c9b0-407b-995e-32f0a0bc4764}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zlasdtest\container">
+      <UniqueIdentifier>{7d903e78-34be-426c-8600-29c25f088f88}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\zlasdtest\container">
+      <UniqueIdentifier>{34f5ce03-8bf3-45ca-a894-a327ac2c2b59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zlasdtest\exercise1a">
+      <UniqueIdentifier>{fb339d4c-1178-496c-b9e7-8894b19b8490}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\zlasdtest\exercise1a">
+      <UniqueIdentifier>{c8be833e-a939-4b62-8486-ed4ab97dc025}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zlasdtest\exercise1b">
+      <UniqueIdentifier>{028283a2-b13d-49ec-82a9-ecbfa197dea8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\zlasdtest\exercise1b">
+      <UniqueIdentifier>{b664b7f9-2103-4ae4-85b6-fe1c3ecf08bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zlasdtest\exercise2a">
+      <UniqueIdentifier>{61ebaa51-cd18-4375-ae45-77dd9ae57acc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\zlasdtest\exercise2a">
+      <UniqueIdentifier>{971360db-ad6b-4138-b2f0-2dce9ae2557d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zlasdtest\exercise2b">
+      <UniqueIdentifier>{f1f8aa08-52d1-44b4-9020-be315c1829ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\zlasdtest\exercise2b">
+      <UniqueIdentifier>{b8777b86-8dfd-41df-b177-dbe7d1d504fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zlasdtest\heap">
+      <UniqueIdentifier>{ab597b7f-fd78-4071-a218-6eb6fdd13ced}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zlasdtest\list">
+      <UniqueIdentifier>{bd793524-ede2-4e91-9c83-e2efced46086}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zlasdtest\pq">
+      <UniqueIdentifier>{3985fbdc-a312-4359-bbb6-a877057ea903}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zlasdtest\set">
+      <UniqueIdentifier>{e40bfbbe-47aa-4a4c-be7f-9e217865eb52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\zlasdtest\vector">
+      <UniqueIdentifier>{29fbf052-5f28-466a-ab30-001fdc25c94e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\heap\heapvec">
+      <UniqueIdentifier>{85b2e584-08cb-4cc2-842e-316bdf2edabf}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\container\container.hpp">
+      <Filter>Header Files\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\container\dictionary.hpp">
+      <Filter>Header Files\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\container\linear.hpp">
+      <Filter>Header Files\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\container\mappable.hpp">
+      <Filter>Header Files\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\container\testable.hpp">
+      <Filter>Header Files\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\container\traversable.hpp">
+      <Filter>Header Files\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\heap\heap.hpp">
+      <Filter>Header Files\heap</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\list\list.hpp">
+      <Filter>Header Files\list</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\set\set.hpp">
+      <Filter>Header Files\set</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\set\lst\setlst.hpp">
+      <Filter>Header Files\set\list</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\set\vec\setvec.hpp">
+      <Filter>Header Files\set\vector</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\vector\vector.hpp">
+      <Filter>Header Files\vector</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\pq\pq.hpp">
+      <Filter>Header Files\pq</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\pq\heap\pqheap.hpp">
+      <Filter>Header Files\pq\heap</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zmytest\test.hpp">
+      <Filter>Header Files\zmytest</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\test.hpp">
+      <Filter>Header Files\zlasdtest</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\container\container.hpp">
+      <Filter>Header Files\zlasdtest\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\container\dictionary.hpp">
+      <Filter>Header Files\zlasdtest\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\container\linear.hpp">
+      <Filter>Header Files\zlasdtest\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\container\mappable.hpp">
+      <Filter>Header Files\zlasdtest\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\container\testable.hpp">
+      <Filter>Header Files\zlasdtest\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\container\traversable.hpp">
+      <Filter>Header Files\zlasdtest\container</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\exercise1a\test.hpp">
+      <Filter>Header Files\zlasdtest\exercise1a</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\exercise1b\test.hpp">
+      <Filter>Header Files\zlasdtest\exercise1b</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\exercise2a\test.hpp">
+      <Filter>Header Files\zlasdtest\exercise2a</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\exercise2b\test.hpp">
+      <Filter>Header Files\zlasdtest\exercise2b</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\heap\heap.hpp">
+      <Filter>Header Files\zlasdtest\heap</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\list\list.hpp">
+      <Filter>Header Files\zlasdtest\list</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\pq\pq.hpp">
+      <Filter>Header Files\zlasdtest\pq</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\set\set.hpp">
+      <Filter>Header Files\zlasdtest\set</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\zlasdtest\vector\vector.hpp">
+      <Filter>Header Files\zlasdtest\vector</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\heap\vec\heapvec.hpp">
+      <Filter>Header Files\heap\heapvec</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\container\dictionary.cpp">
+      <Filter>Source Files\container</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\container\linear.cpp">
+      <Filter>Source Files\container</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\container\mappable.cpp">
+      <Filter>Source Files\container</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\container\traversable.cpp">
+      <Filter>Source Files\container</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\heap\vec\heapvec.cpp">
+      <Filter>Source Files\heap\vec</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\list\list.cpp">
+      <Filter>Source Files\list</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\pq\heap\pqheap.cpp">
+      <Filter>Source Files\pq\heap</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\set\lst\setlst.cpp">
+      <Filter>Source Files\set\list</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\set\vec\setvec.cpp">
+      <Filter>Source Files\set\vector</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\vector\vector.cpp">
+      <Filter>Source Files\vector</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\zmytest\test.cpp">
+      <Filter>Source Files\zmytest</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\zlasdtest\test.cpp">
+      <Filter>Source Files\zlasdtest</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\zlasdtest\container\container.cpp">
+      <Filter>Source Files\zlasdtest\container</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\zlasdtest\exercise1a\fulltest.cpp">
+      <Filter>Source Files\zlasdtest\exercise1a</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\zlasdtest\exercise1a\simpletest.cpp">
+      <Filter>Source Files\zlasdtest\exercise1a</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\zlasdtest\exercise1b\fulltest.cpp">
+      <Filter>Source Files\zlasdtest\exercise1b</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\zlasdtest\exercise1b\simpletest.cpp">
+      <Filter>Source Files\zlasdtest\exercise1b</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\zlasdtest\exercise2a\fulltest.cpp">
+      <Filter>Source Files\zlasdtest\exercise2a</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\zlasdtest\exercise2a\simpletest.cpp">
+      <Filter>Source Files\zlasdtest\exercise2a</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\zlasdtest\exercise2b\fulltest.cpp">
+      <Filter>Source Files\zlasdtest\exercise2b</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\zlasdtest\exercise2b\simpletest.cpp">
+      <Filter>Source Files\zlasdtest\exercise2b</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
